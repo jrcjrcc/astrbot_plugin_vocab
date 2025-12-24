@@ -1,0 +1,5 @@
+name: "astrbot_plugin_vocab"
+version: v1.0.0 
+author: anchor 
+desc: 单词背诵
+repository: https://github.com/anchorAnc/astrbot_plugin_vocab
